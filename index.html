@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>бенто. — тортики в коробочке</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Prata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="#">бенто.</a>
+    <a class="header-order" href="#steps">заказать</a>
+  </header>
+
+  <main>
+    <!-- Герой: интерактивный тортик -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Тортик<br>в коробочке</h1>
+        <p class="hero-note">
+          Мини-торты 8–12 см на день рождения, годовщину
+          или просто так. Печём утром, доставляем днём.
+        </p>
+        <a class="cta" href="#steps">Заказать</a>
+      </div>
+
+      <div class="cake-stage">
+        <svg class="cake" viewBox="0 0 220 190" role="img" aria-label="Бенто-торт в коробке">
+          <!-- коробка -->
+          <rect x="30" y="105" width="160" height="62" rx="10" class="box-body"/>
+          <rect x="18" y="92" width="184" height="22" rx="11" class="box-lid"/>
+          <!-- торт -->
+          <rect x="70" y="88" width="80" height="32" rx="10" class="cake-body"/>
+          <path class="frosting" d="M70 95
+                   q 5 14 12 2 q 6 16 14 3 q 7 15 15 2 q 6 14 13 2 q 7 15 14 3 q 5 -12 12 -2
+                   v -8 a 10 10 0 0 0 -10 -10 h -60 a 10 10 0 0 0 -10 10 z"/>
+          <!-- вишенка -->
+          <circle cx="110" cy="70" r="7" class="cherry"/>
+          <path d="M110 63 q 6 -12 16 -14" class="cherry-stem"/>
+        </svg>
+
+        <div class="flavors-pick" role="group" aria-label="Выберите вкус">
+          <button class="flavor is-active" data-flavor="strawberry">клубника</button>
+          <button class="flavor" data-flavor="pistachio">фисташка</button>
+          <button class="flavor" data-flavor="chocolate">шоколад</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Размеры: сетка как бенто-бокс -->
+    <section class="boxes">
+      <h2>Размеры</h2>
+      <div class="bento">
+        <article class="tile">
+          <p class="tile-size">8 см</p>
+          <p class="tile-desc">на 1–2 человек</p>
+          <p class="tile-price">1 200 ₽</p>
+        </article>
+        <article class="tile">
+          <p class="tile-size">10 см</p>
+          <p class="tile-desc">на 2–3 человек</p>
+          <p class="tile-price">1 800 ₽</p>
+        </article>
+        <article class="tile">
+          <p class="tile-size">12 см</p>
+          <p class="tile-desc">на 4 человек</p>
+          <p class="tile-price">2 500 ₽</p>
+        </article>
+        <article class="tile tile-extra">
+          <p class="tile-size">+ свечи</p>
+          <p class="tile-desc">и открытка с вашим текстом</p>
+          <p class="tile-price">бесплатно</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Вкусы -->
+    <section class="flavors">
+      <h2>Вкусы</h2>
+      <ul class="flavor-list">
+        <li>
+          <h3>Клубника и ваниль</h3>
+          <p>Ванильный бисквит, клубничное варенье, сливочный крем</p>
+        </li>
+        <li>
+          <h3>Фисташка и малина</h3>
+          <p>Фисташковый бисквит, малиновый конфит, крем-чиз</p>
+        </li>
+        <li>
+          <h3>Шоколад и вишня</h3>
+          <p>Шоколадный бисквит, вишнёвый компот, ганаш</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Как заказать: это правда последовательность -->
+    <section class="steps" id="steps">
+      <h2>Как заказать</h2>
+      <ol class="step-list">
+        <li>
+          <span class="step-num">1</span>
+          <div>
+            <h3>Напишите нам</h3>
+            <p>Вкус, размер, дата и надпись на торте.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <div>
+            <h3>Подтвердите заказ</h3>
+            <p>Пришлём эскиз и цену, оплата после этого.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <div>
+            <h3>Заберите или ждите доставку</h3>
+            <p>Самовывоз у метро, доставка по городу курьером.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p class="footer-title">бенто.</p>
+      <p>Москва, Часовой переулок 4</p>
+    </div>
+    <div>
+      <p>Ежедневно: 10:00–20:00</p>
+      <p>+7 900 000-00-00</p>
+    </div>
+    <div>
+      <a href="#">Telegram</a>
+      <a href="#">WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
